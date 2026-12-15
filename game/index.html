@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Twin Peeks: five illustrated spot-the-difference hunts with a synced magnifier, streak scoring, hints, and a draining clock.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13' cy='13' r='9' fill='none' stroke='%23f7b731' stroke-width='4'/%3E%3Cline x1='20' y1='20' x2='28' y2='28' stroke='%23f7b731' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Twin Peeks — Spot the Difference</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #14213d;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    overflow: hidden;
+  }
+  #stage { position: relative; line-height: 0; }
+  canvas {
+    width: min(100vw, 160vh); height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,.55);
+    cursor: crosshair;
+    background: #1d2b4f;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
